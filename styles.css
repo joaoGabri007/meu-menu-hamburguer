@@ -1,0 +1,91 @@
+@charset "UTF-8";
+
+* {
+    font-family: Arial, Helvetica, sans-serif;
+
+    margin: 0px;
+    padding: 0px; /*Isso aqui faz com que a página não fique com aqueles espacinhos no título*/
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+}
+
+header {
+    background-color: gray;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: auto;
+}
+
+header > h1 {
+    padding: 10px;
+    text-align: center;
+    font-family: "Cinzel", serif;
+    text-shadow: -1px -1px 0 yellow,
+    1px -1px 0 yellow,
+    -1px 1px 0 yellow,
+    1px 1px 0 yellow;
+}
+
+i#burguer {
+    background-color: rgb(53, 53, 53);
+    color: blueviolet;
+    width: 100vw;
+    text-align: center;             /*esse e as configuracoes do icone*/
+    padding: 10px;
+    cursor: pointer;
+}
+
+i#burguer:hover {
+    background-color: white;     /*esse muda o icone e o fundo do icone*/
+    color: brown;
+}
+
+menu {
+    display: none; /*esse faz os links (menu) sumir, o Java faz aparecer*/
+}
+
+menu > ul {
+    list-style-type: none;
+}
+
+menu > ul > li > a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    text-align: center;
+    background-color: rgb(99, 83, 83);
+    color: rgb(255, 255, 255);
+    border-top: 2px solid rgb(0, 0, 0);
+}
+
+menu > ul > li > a:hover {
+    background-color: gainsboro;
+}
+
+main {
+    width: 90%;
+    background-color: white;
+    margin: auto;
+    margin-top: 10px; /*O margin-top:10px; é o afastamento do quadro branco com a parte cinza (onde esta os links)*/
+    padding: 10px;
+    border-radius: 10px;
+}
+
+article > h2 {
+    padding-bottom: 20px; 
+    font-family: "Cinzel", serif;
+}
+
+article > p {
+    text-align: justify;
+    margin-bottom: 20px;
+    text-indent: 20px;
+}
